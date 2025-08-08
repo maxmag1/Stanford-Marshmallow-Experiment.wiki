@@ -1,4 +1,4 @@
-Picture yourself sitting in a room with a fluffy marshmallow directly in front of you. You are given the option to eat it right away or to hold off and have two marshmallows instead. This straightforward setup gave rise to the Stanford Marshmallow Experiment, one of the most well-known psychological studies ever conducted.
+Picture yourself sitting in a room with a fluffy marshmallow directly in front of you. You are given the option to eat it right away or to hold off and have two marshmallows instead. This straightforward setup gave rise to the **[Stanford Marshmallow Experiment](https://maxmag.org/psychology/stanford-marshmallow-experiment/)**, one of the most well-known psychological studies ever conducted.
 
 This experiment, which was carried out in the late 1960s and early 1970s, involved more than just candy. It still provokes discussion among psychologists today and provided unexpected insights into self-control, delayed gratification, and future success.
 
@@ -62,6 +62,6 @@ Instant gratification is ubiquitous in today's fast-paced world, from binge-watc
 But it also cautions us against judging people's choices before knowing the background of their lives. In certain situations, it's best to eat the marshmallow right away.
 
 ## **Concluding remarks**
-The Stanford Marshmallow Experiment continues to be an intriguing window into human behavior, demonstrating that while waiting for a larger reward can be associated with future success, context and trust are important factors in decision-making.
+The **[Stanford Marshmallow Experiment](https://maxmag.org/psychology/stanford-marshmallow-experiment/)** continues to be an intriguing window into human behavior, demonstrating that while waiting for a larger reward can be associated with future success, context and trust are important factors in decision-making.
 
 Ultimately, creating the ideal atmosphere, frame of mind, and opportunities that make waiting worthwhile is more important than simply avoiding the marshmallow.
